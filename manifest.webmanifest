@@ -1,7 +1,7 @@
 {
   "name": "SHADOW SWITCH",
   "short_name": "Shadow Switch",
-  "description": "One hero, two overlapping worlds. A puzzle platformer.",
+  "description": "One hero, two overlapping worlds. A logic puzzle.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
